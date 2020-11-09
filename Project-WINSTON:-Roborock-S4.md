@@ -9,7 +9,16 @@
 8. Uninstall app
 9. Resume use of the current MiHome app if desired.
 10. Snippet added to `configuration.yaml
-# Resources
+### Resources
 - [HA Xiaomi Miio](https://www.home-assistant.io/integrations/xiaomi_miio/)
 - [Integrating the Roborock S4 in Home Assistant ](https://aarongodfrey.dev/home%20automation/integrating_the_roborock_s4_in_home_assistant/)
 - [Home Assistant Roborock in detail step by step](https://home-automations.net/home-assistant-roborock-in-detail-step-by-step/)
+# Lovelace Dashboard
+## Vacuum Card
+Vacuum cleaner card for Home Assistant Lovelace UI  care of [denysdovhan](https://github.com/denysdovhan/vacuum-card).
+![](https://user-images.githubusercontent.com/3459374/83282788-c9e30280-a1e2-11ea-8e13-6208169ddc0a.png)
+1. Download [HACS](https://hacs.xyz/).
+2. Navigate to `HACS` > `Frontend` and search for `Vacuum Card`. 
+3. Head to Lovelace and you should see a new UI element called `Vacuum Card`.
+### Resources
+[Vacuum Card](https://github.com/denysdovhan/vacuum-card)
