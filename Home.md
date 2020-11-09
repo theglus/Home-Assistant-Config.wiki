@@ -1,1 +1,2 @@
-Welcome to the Home-Assistant-Config wiki!
+Welcome to my wiki, I hope it helps you with your Home Assistant setup 
+
