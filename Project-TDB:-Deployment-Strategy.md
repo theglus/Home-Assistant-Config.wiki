@@ -1,4 +1,10 @@
-# Local
+# `dev` for Pre-production
+## GitHub
+- Create `dev` branch from master
+## Local
+### Checkout `dev` from origin
+`git fetch`
+`git checkout dev`
 ### Setup `HostName` alias
 ```
 Host ha
