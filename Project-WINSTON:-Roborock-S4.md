@@ -22,5 +22,7 @@ Vacuum cleaner card for Home Assistant Lovelace UI  care of [denysdovhan](https:
 1. Download [HACS](https://hacs.xyz/).
 2. Navigate to `HACS` > `Frontend` and search for `Vacuum Card`. 
 3. Head to Lovelace and you should see a new UI element called `Vacuum Card`.
+# End Result
+![Icy Nights](https://64.media.tumblr.com/633537d711cb58cd752b7001d6fc7741/tumblr_ojkvys9yPi1vnqmpbo1_500.gifv)
 ### Resources
 [Vacuum Card](https://github.com/denysdovhan/vacuum-card)
