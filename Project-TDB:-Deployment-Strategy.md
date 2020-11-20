@@ -4,6 +4,7 @@
 ## Local
 ### Checkout `dev` from origin
 `git fetch`
+
 `git checkout dev`
 ### Setup `HostName` alias
 ```
