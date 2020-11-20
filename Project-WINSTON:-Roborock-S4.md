@@ -1,6 +1,5 @@
-# Background
-![Ice Bear GIF](https://i.kym-cdn.com/photos/images/original/001/001/592/fb8.gif)
 # Setup
+![Ice Bear GIF](https://i.kym-cdn.com/photos/images/original/001/001/592/fb8.gif)
 1. Download newest MiHome app.
 2. Setup device in app. I used US servers without issue.
 3. Install [MiHome 5.4.49](https://www.apkmirror.com/apk/xiaomi-inc/mihome/mihome-5-4-49-release/)
@@ -22,7 +21,7 @@ Vacuum cleaner card for Home Assistant Lovelace UI  care of [denysdovhan](https:
 1. Download [HACS](https://hacs.xyz/).
 2. Navigate to `HACS` > `Frontend` and search for `Vacuum Card`. 
 3. Head to Lovelace and you should see a new UI element called `Vacuum Card`.
-# End Result
-![Icy Nights](https://64.media.tumblr.com/633537d711cb58cd752b7001d6fc7741/tumblr_ojkvys9yPi1vnqmpbo1_500.gifv)
 ### Resources
 [Vacuum Card](https://github.com/denysdovhan/vacuum-card)
+# End Result
+![Icy Nights](https://64.media.tumblr.com/633537d711cb58cd752b7001d6fc7741/tumblr_ojkvys9yPi1vnqmpbo1_500.gifv)
