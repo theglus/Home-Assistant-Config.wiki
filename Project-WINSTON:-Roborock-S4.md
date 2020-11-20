@@ -1,3 +1,5 @@
+# Background
+![Ice Bear GIF](https://i.kym-cdn.com/photos/images/original/001/001/592/fb8.gif)
 # Setup
 1. Download newest MiHome app.
 2. Setup device in app. I used US servers without issue.
