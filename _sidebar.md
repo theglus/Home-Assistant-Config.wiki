@@ -2,4 +2,8 @@
 * [Access HA via SSH](https://github.com/theglus/Home-Assistant-Config/wiki/Access-HA-via-SSH)
 * [Version Control + Config Sharing](https://github.com/theglus/Home-Assistant-Config/wiki/Version-Control-and-Deployment)
 
+[Project DENNIS](https://github.com/theglus/Home-Assistant-Config/wiki/Project:-DENNIS)
+* [NVIDIA Shield TV Pro](https://github.com/theglus/Home-Assistant-Config/wiki/NVIDIA-Shield-TV-Pro)
+* [Denon AVR](https://github.com/theglus/Home-Assistant-Config/wiki/Denon-AVR)
+
 [Project WINSTON](https://github.com/theglus/Home-Assistant-Config/wiki/Project-WINSTON:-Roborock-S4)
