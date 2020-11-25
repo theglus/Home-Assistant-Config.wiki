@@ -1,0 +1,22 @@
+=== To-do ===
+* Master explained
+* Dev explained
+* Feature branching
+* Rebase vs. Merge
+* Setup Git Pull add-on
+* Configure Git Pull with private key
+* Create Dev branch on GitHub
+* Setup pushpull locally
+
+dev for Pre-production
+GitHub
+* Create dev branch from master
+Local
+Checkout dev from origin
+ git fetch
+
+ git checkout dev
+=== Setup HostName alias ===
+
+=== Automate using pushpull ===
+ git config alias.pushpull '!git push && ssh <rootha> "cd /config && git checkout dev && git pull"'
