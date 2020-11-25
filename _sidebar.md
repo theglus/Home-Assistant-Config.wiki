@@ -7,3 +7,9 @@
 * [Denon AVR](https://github.com/theglus/Home-Assistant-Config/wiki/Denon-AVR)
 
 [Project WINSTON](https://github.com/theglus/Home-Assistant-Config/wiki/Project-WINSTON:-Roborock-S4)
+
+Project KIRBY
+
+Project C.H.A.D
+
+Project FARNSWORTH
