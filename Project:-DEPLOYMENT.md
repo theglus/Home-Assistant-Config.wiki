@@ -1,4 +1,4 @@
-![](https://giphy.com/gifs/cravetvcanada-letterkenny-9A3sZkXTA1IuADrOZo)
+![](https://media2.giphy.com/media/9A3sZkXTA1IuADrOZo/giphy.gif)
 
 # `dev` for Pre-production
 ## GitHub
