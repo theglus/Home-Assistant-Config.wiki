@@ -7,6 +7,8 @@
 * Configure Git Pull with private key
 * Create Dev branch on GitHub
 * Setup pushpull locally
+== Overview ==
+[[https://media2.giphy.com/media/9A3sZkXTA1IuADrOZo/giphy.gif|caption]]
 
 dev for Pre-production
 GitHub
