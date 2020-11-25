@@ -1,10 +1,10 @@
 Welcome to my wiki, I hope it helps you with your Home Assistant setup 
 
-== [[Project: DEPLOYMENT]] ==
+== [[Project DEPLOYMENT]] ==
 * [[Access HA via SSH]]
 * [[Maintaining HA using GitHub]]
 * [[Version Control and Deployment]]
-== [[Project: DENNIS]] ==
+== [[Project DENNIS]] ==
 Create a streamlined home theater experience through the setup, integration, and automation of the following devices: Sony XBR55X900H (Sonny), Denon AVR-S960H (Dennis), NVIDIA Shield TV Pro (SHIELD).
 * [[NVIDIA Shield TV Pro]]
 * [[Denon AVR]]
