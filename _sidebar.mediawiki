@@ -1,8 +1,8 @@
-[[Project: DEPLOYMENT]]
+[[Project DEPLOYMENT]]
 * [[Access HA via SSH]]
 * [[Maintaining HA using GitHub]]
 * [[Version Control and Deployment]]
-[[Project: DENNIS]]
+[[Project DENNIS]]
 * [[NVIDIA Shield TV Pro]]
 * [[Denon AVR]]
 
