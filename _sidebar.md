@@ -12,5 +12,12 @@
 Project KIRBY
 
 Project C.H.A.D
+* Android TV remote card
+* AVR remote card
+* Winston card
+* Winston map
+* System dashboard
+* Color selector
+* Brightness slider
 
 Project FARNSWORTH
