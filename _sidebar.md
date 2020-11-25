@@ -1,5 +1,6 @@
 [Project DEPLOYMENT](https://github.com/theglus/Home-Assistant-Config/wiki/Project:-DEPLOYMENT)
 * [Access HA via SSH](https://github.com/theglus/Home-Assistant-Config/wiki/Access-HA-via-SSH)
+* Maintaining HA using GitHub
 * [Version Control + Config Sharing](https://github.com/theglus/Home-Assistant-Config/wiki/Version-Control-and-Deployment)
 
 [Project DENNIS](https://github.com/theglus/Home-Assistant-Config/wiki/Project:-DENNIS)
