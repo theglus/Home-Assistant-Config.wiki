@@ -1,3 +1,5 @@
+![](https://giphy.com/gifs/cravetvcanada-letterkenny-9A3sZkXTA1IuADrOZo)
+
 # `dev` for Pre-production
 ## GitHub
 - Create `dev` branch from master
