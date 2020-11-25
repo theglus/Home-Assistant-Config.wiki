@@ -1,0 +1,15 @@
+== To-do ==
+== Create key locally ==
+== USB loading ==
+== SSH Add-on ==
+== Setup HostName alias == 
+ Host ha
+    HostName 000.000.000.00
+    User root
+    Port 00000
+ Host rootha
+    HostName 000.000.000.00
+    User root
+    Port 0000
+
+
