@@ -1,0 +1,7 @@
+Android TV remote card
+AVR remote card
+Winston card
+Winston map
+System dashboard
+Color selector
+Brightness slider
