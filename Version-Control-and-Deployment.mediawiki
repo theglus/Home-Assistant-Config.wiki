@@ -9,16 +9,15 @@
 * Setup pushpull locally
 == Overview ==
 [[https://media2.giphy.com/media/9A3sZkXTA1IuADrOZo/giphy.gif|caption]]
-
-dev for Pre-production
-GitHub
+== Branching Strategy == 
+Master vs. Dev vs. Feature branching
+== Setup Git Pull add-on ==
+WIP
+=== Configure Git Pull with private key ===
+== Establish <code>dev</code> branch for testing ==
 * Create dev branch from master
-Local
 Checkout dev from origin
  git fetch
-
  git checkout dev
-=== Setup HostName alias ===
-
 === Automate using pushpull ===
  git config alias.pushpull '!git push && ssh <rootha> "cd /config && git checkout dev && git pull"'
