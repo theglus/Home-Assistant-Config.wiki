@@ -1,5 +1,5 @@
 == Overview ==
-The [https://github.com/theglus/Home-Assistant-Config/wiki/Access-HA-via-SSH/_edit Home Assistant Installer] allows you to get started with Home Assistant without the need for Linux experience. Unfortunately do to the integrated nature of HassOS, those who are familiar with traditional Linux distros may find interacting with the host system a little awkward. 
+The [https://github.com/theglus/Home-Assistant-Config/wiki/Access-HA-via-SSH/_edit Home Assistant Installer] allows you to get started with Home Assistant without the need for Linux experience. Unfortunately due to the integrated nature of HassOS, those who are familiar with traditional Linux distros may find interacting with the host system a little awkward. 
 
 [[https://media1.tenor.com/images/3dd1a280ad9fb65a58c8822276427584/tenor.gif|caption]]
 
