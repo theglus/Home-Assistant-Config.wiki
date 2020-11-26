@@ -1,4 +1,4 @@
-### To-do
+=== To-do ===
 * Integration + setup
 * media_player vs denonavr
 * source mode
