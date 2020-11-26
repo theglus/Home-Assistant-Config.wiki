@@ -1,5 +1,6 @@
 == Setup ==
-[https://i.kym-cdn.com/photos/images/original/001/001/592/fb8.gif| Ice Bear GIF]]
+[[https://i.kym-cdn.com/photos/images/original/001/001/592/fb8.gif|Ice Bear GIF]]
+
 1. Download newest MiHome app.
 2. Setup device in app. I used US servers without issue.
 3. Install [https://www.apkmirror.com/apk/xiaomi-inc/mihome/mihome-5-4-49-release/ MiHome 5.4.49]
