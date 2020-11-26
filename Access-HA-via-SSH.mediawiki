@@ -1,7 +1,8 @@
 == Overview ==
 One of the great things about Hone Assistant is that you don't have to work about installing or maintaining an OS. 
 The problem is it is far from straight forward to interact with it in a headless fashion as the host system isn't easily accessible. 
-[[https://tenor.com/QL7d.gif|awkward]]
+[[https://media1.tenor.com/images/3dd1a280ad9fb65a58c8822276427584/tenor.gif|caption]]
+
 == Create key locally ==
 == USB loading ==
 == SSH Add-on ==
