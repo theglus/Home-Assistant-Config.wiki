@@ -7,8 +7,8 @@ Home Assistant and it's associated add-ons each run as their own container withi
 
 For clarity I will be using the following terms:
 
-HA = Home Assistant Server
-Local machine = Computer used to SSH into Home Assistant.
+* HA = Home Assistant Server
+* Local machine = Computer used to SSH into Home Assistant.
 
 == Create key locally ==
 The first step is to retrieve the public rsa key from you local machine. This typically is found in <code>~/.ssh</code>. It's easy to locate your public key withing <code>.ssh</code> as it will have a <code>.pub</code> extension.
