@@ -1,1 +1,0 @@
-![GIF](https://i.imgur.com/N11YWwJ.gif)
