@@ -1,4 +1,4 @@
-== Setup ==
+= Setup =
 [[https://i.kym-cdn.com/photos/images/original/001/001/592/fb8.gif|Ice Bear GIF]]
 
 # Download newest MiHome app.
@@ -11,18 +11,18 @@
 # Uninstall app
 # Resume use of the current MiHome app if desired.
 # Snippet added to <code>configuration.yaml</code>
-=== Resources ===
+== Resources ==
 * [https://www.home-assistant.io/integrations/xiaomi_miio/ HA Xiaomi Miio]
 * [https://aarongodfrey.dev/home%20automation/integrating_the_roborock_s4_in_home_assistant/ Integrating the Roborock S4 in Home Assistant]
 * [https://home-automations.net/home-assistant-roborock-in-detail-step-by-step/ Home Assistant Roborock in detail step by step]
-== Lovelace Dashboard ==
-=== Vacuum Card ===
+= Lovelace Dashboard =
+== Vacuum Card ==
 Vacuum cleaner card for Home Assistant Lovelace UI  care of [https://github.com/denysdovhan/vacuum-card denysdovhan].
 [[https://user-images.githubusercontent.com/3459374/83282788-c9e30280-a1e2-11ea-8e13-6208169ddc0a.png]]
 # Download [https://hacs.xyz/ HACS].
 # Navigate to <code>HACS</code> > <code>Frontend</code> and search for <code>Vacuum Card<code>. 
 # Head to Lovelace and you should see a new UI element called <code>Vacuum Card</code>.
-=== Resources ===
+== Resources ==
 [https://github.com/denysdovhan/vacuum-card Vacuum Card]
-== End Result ==
+= End Result =
 [[https://64.media.tumblr.com/633537d711cb58cd752b7001d6fc7741/tumblr_ojkvys9yPi1vnqmpbo1_500.gif|Icy Nights]]
