@@ -20,7 +20,7 @@ This will be accomplished through the setup, integration, and automation of a Ro
 Integrate Dyson TP04 air purifying fan and it's associated humidity, temp, and AQI sensors.
 == [[Project C.H.A.D]] ==
 Central Home Assistant Dashboard.
-* Android TV remote card
+* [[Android TV remote card]]
 * AVR remote card
 * Winston card
 * Winston map
