@@ -1,5 +1,24 @@
-= Custom Lovelace Card =
+== Card Elements ==
 
 * [https://github.com/ofekashery/vertical-stack-in-card Vertical Stack In Card]
 ** [https://www.home-assistant.io/lovelace/picture-entity/ Picture Entity Card]
 
+== Card Layout ==
+
+* Background image
+* Quick select buttons
+** Power button [https://github.com/iantrich/radial-menu Radial Menu] 
+*** TV
+*** Receiver
+*** Shield
+** Netflix
+** Hulu
+** Remote finder
+* Remote Nav
+** Up
+** Down
+** Right
+** Left
+** Select
+** Back
+** Home
