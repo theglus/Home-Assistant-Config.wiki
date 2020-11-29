@@ -25,6 +25,7 @@ Now that we have our public RSA key, we need to get it onto our Home Assistant S
 * On your local machine format the USB as <code>FAT32</code> and name it <code>CONFIG</code>.
 * Next we need to create a file on the USB called <code>authorized_keys</code> with our public RSA key. This can be quickly accomplished in terminal using the following command. 
  echo '<ssh rsa key>' >/Volumes/CONFIG/authorized_keys
+
 * Eject the USB from your local machine and plug it into your HA server. 
 * The file will be automatically imported into the proper directory upon reboot of the server.
 == SSH Add-on ==
