@@ -29,14 +29,50 @@ Now that we have our public RSA key, we need to get it onto our Home Assistant S
 * Eject the USB from your local machine and plug it into your HA server. 
 * The file will be automatically imported into the proper directory upon reboot of the server.
 == SSH Add-on ==
+Once the SSH key has been imported, the last step is to install the [https://github.com/home-assistant/addons/tree/master/ssh Terminal & SSH add-on].
+
+Follow these steps to get the add-on installed on your system:
+
+# This add-on is only visible to "Advanced Mode" users. To enable advanced mode, go to '''Profile''' -> and turn on '''Advanced Mode'''.
+# Navigate in your Home Assistant frontend to '''Supervisor''' -> '''Add-on Store'''.
+# Find the "Terminal & SSH" add-on and click it.
+# Click on the "INSTALL" button.
+
+Head over to the '''Configuration''' tab to add your public RSA key. 
+
+The resulting config should look something like this:
+
+ <nowiki>authorized_keys:
+   - >-
+     ssh-rsa AAAAB3NzaC1yc2EAAAABIwAAAQEA879BJGYlPTLIuc9/R5MYiN4yc/YiCLcdBpSdzgK9Dt0Bkfe3rSz5cPm4wmehdE7GkVFXrBJ2YHqPLuM1yx1AUxIebpwlIl9f/aUHOts9eVnVh4NztPy0iSU/Sv0b2ODQQvcy2vYcujlorscl8JjAgfWsO3W4iGEe6QwBpVomcME8IU35v5VbylM9ORQa6wvZMVrPECBvwItTY8cPWH3MGZiK/74eHbSLKA4PY3gM4GHI450Nie16yggEg2aTQfWA1rry9JYWEoHS9pJ1dnLqZU3k/8OWgqJrilwSoC5rGjgp93iu0H8T6+mEHGRQe84Nk1y5lESSWIbn6P636Bl3uQ== your@email.com
+  password: ''
+  server:
+    tcp_forwarding: false</nowiki>
+
+== SSH into Home Assistant! ==
+Home Assistant is now configured for SSH access from your local machine, it's time to test it out. Head to terminal and enter the following command:
+
+ ssh root@<ip> -p 0000
+
+If everything goes as planned, terminal should spit back the following:
+
+ <nowiki>
+ _    _                                         _     _              _   
+| |  | |                          /\           (_)   | |            | |  
+| |__| | ___  _ __ ___   ___     /  \   ___ ___ _ ___| |_ __ _ _ __ | |_ 
+|  __  |/ _ \| '_ ` _ \ / _ \   / /\ \ / __/ __| / __| __/ _` | '_ \| __|
+| |  | | (_) | | | | | |  __/  / ____ \\__ \__ \ \__ \ || (_| | | | | |_ 
+|_|  |_|\___/|_| |_| |_|\___| /_/    \_\___/___/_|___/\__\__,_|_| |_|\__|
+                                                                         
+
+Our command line:
+$ ha help
+</nowiki>
 == Setup HostName alias == 
- Host ha
-    HostName 000.000.000.00
-    User root
-    Port 00000
+One thing I've done to make life easier is to create a HostName alias for Home Assistant on my local machine. This allows me to only type <code>ssh rootha</code> instead of <code>ssh root@<ip> -p 0000</code> to access Home Assistant.
+
+This can be accomplished by updating <code>~/.ssh/known_hosts</code> with the following:
  Host rootha
     HostName 000.000.000.00
     User root
     Port 0000
-
-
