@@ -1,0 +1,5 @@
+= Custom Lovelace Card =
+
+* [https://github.com/ofekashery/vertical-stack-in-card Vertical Stack In Card]
+** [https://www.home-assistant.io/lovelace/picture-entity/ Picture Entity Card]
+
