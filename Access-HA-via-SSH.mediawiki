@@ -21,7 +21,12 @@ If you can't locate <code>~/.ssh</code> or find that the directory is empty, you
 
 == USB loading ==
 Now that we have our public RSA key, we need to get it onto our Home Assistant Server. This will require sideload the a file called <code>authorized_keys</code> to HA using a USB flash drive. 
-# On your local machine format the USB as <code>FAT32</code> and name it <code>CONFIG</code>
+
+* On your local machine format the USB as <code>FAT32</code> and name it <code>CONFIG</code>.
+* Next we need to create a file on the USB called <code>authorized_keys</code> with our public RSA key. This can be quickly accomplished in terminal using the following command. 
+<code>echo '<ssh rsa key>' >/Volumes/CONFIG/authorized_keys</code>
+* Eject the USB from your local machine and plug it into your HA server. 
+* The file will be automatically imported into the proper directory upon reboot of the server.
 == SSH Add-on ==
 == Setup HostName alias == 
  Host ha
