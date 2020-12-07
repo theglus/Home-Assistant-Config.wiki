@@ -1,3 +1,141 @@
+= Remote Logic =
+== Shared Controls ==
+Shared via controlled by NVIDIA SHIELD TV Pro.
+=== Toggle Power ===
+
+ toggle_power:
+   alias: Toggle Shield Power
+   sequence:
+     - service: androidtv.adb_command
+       data:
+         entity_id: media_player.shield_tv
+         command: "POWER"
+   mode: queued
+   icon: mdi:power
+
+=== Navigate Home ===
+
+ nav_home:
+   alias: Navigate Home
+   sequence:
+     - service: androidtv.adb_command
+       data:
+         entity_id: media_player.shield_tv
+         command: "HOME"
+   mode: queued
+   icon: mdi:home-circle-outline
+
+=== Navigate Back ===
+
+ nav_back:
+  alias: Navigate Back
+  sequence:
+    - service: androidtv.adb_command
+      data:
+        entity_id: media_player.shield_tv
+        command: "BACK"
+  mode: queued
+  icon: mdi:step-backward
+
+=== Navigate Enter === 
+
+ nav_enter:
+   alias: Navigate Enter
+   sequence:
+     - service: androidtv.adb_command
+       data:
+         entity_id: media_player.shield_tv
+         command: "ENTER"
+   mode: queued
+   icon: mdi:cursor-default-click-outline
+
+=== Navigate Up ===
+
+ nav_up:
+   alias: Navigate Up
+   sequence:
+     - service: androidtv.adb_command
+       data:
+         entity_id: media_player.shield_tv
+         command: "UP"
+   mode: queued
+   icon: mdi:chevron-up-circle-outline
+
+=== Navigate Down ===
+
+ nav_down:
+   alias: Navigate Down
+   sequence:
+     - service: androidtv.adb_command
+       data:
+         entity_id: media_player.shield_tv
+         command: "DOWN"
+   mode: queued
+   icon: mdi:chevron-down-circle-outline
+
+=== Navigate Left ===
+
+ nav_left:
+   alias: Navigate Left
+   sequence:
+     - service: androidtv.adb_command
+       data:
+         entity_id: media_player.shield_tv
+         command: "LEFT"
+   mode: queued
+   icon: mdi:chevron-left-circle-outline
+
+=== Navigate Right ===
+
+ nav_right:
+   alias: Navigate Right
+   sequence:
+     - service: androidtv.adb_command
+       data:
+         entity_id: media_player.shield_tv
+         command: "RIGHT"
+   mode: queued
+   icon: mdi:chevron-right-circle-outline
+
+== SHIELDS Controls ==
+=== Launch Hulu ===
+
+ launch_hulu:
+   alias: Launch Hulu
+   sequence:
+     - service: androidtv.adb_command
+       data:
+         entity_id: media_player.shield_tv
+         command: "am start -a android.intent.action.VIEW -d -n com.hulu.livingroomplus/.MainActivity"
+   mode: queued
+   icon: mdi:hulu
+
+=== Launch Netflix ===
+
+ launch_netflix:
+  alias: Launch Netflix
+  sequence:
+    - service: androidtv.adb_command
+      data:
+        entity_id: media_player.shield_tv
+        command: "am start -a android.intent.action.VIEW -d -n com.netflix.ninja/.MainActivity"
+  mode: queued
+  icon: mdi:netflix
+
+=== Remote Finder ===
+
+ remote_finder:
+   alias: Remote Finder
+   icon: mdi:target
+   mode: single
+   sequence:
+   - data:
+       command: 
+         am start -a android.intent.action.VIEW -d -n com.nvidia.remotelocator/.ShieldRemoteLocatorActivity
+       entity_id: media_player.shield_tv
+     service: androidtv.adb_command
+
+= Archived =
 == Card Elements ==
 
 * [https://github.com/ofekashery/vertical-stack-in-card Vertical Stack In Card]
@@ -22,107 +160,3 @@
 ** Select
 ** Back
 ** Home
-
- launch_hulu:
-   alias: Launch Hulu
-   sequence:
-     - service: androidtv.adb_command
-       data:
-         entity_id: media_player.shield_tv
-         command: "am start -a android.intent.action.VIEW -d -n com.hulu.livingroomplus/.MainActivity"
-   mode: queued
-   icon: mdi:hulu
-
-
- launch_netflix:
-  alias: Launch Netflix
-  sequence:
-    - service: androidtv.adb_command
-      data:
-        entity_id: media_player.shield_tv
-        command: "am start -a android.intent.action.VIEW -d -n com.netflix.ninja/.MainActivity"
-  mode: queued
-  icon: mdi:netflix
-
- nav_back:
-  alias: Navigate Back
-  sequence:
-    - service: androidtv.adb_command
-      data:
-        entity_id: media_player.shield_tv
-        command: "BACK"
-  mode: queued
-  icon: mdi:step-backward
-nav_down:
-  alias: Navigate Down
-  sequence:
-    - service: androidtv.adb_command
-      data:
-        entity_id: media_player.shield_tv
-        command: "DOWN"
-  mode: queued
-  icon: mdi:chevron-down-circle-outline
-nav_enter:
-  alias: Navigate Enter
-  sequence:
-    - service: androidtv.adb_command
-      data:
-        entity_id: media_player.shield_tv
-        command: "ENTER"
-  mode: queued
-  icon: mdi:cursor-default-click-outline
-nav_home:
-  alias: Navigate Home
-  sequence:
-    - service: androidtv.adb_command
-      data:
-        entity_id: media_player.shield_tv
-        command: "HOME"
-  mode: queued
-  icon: mdi:home-circle-outline
-nav_left:
-  alias: Navigate Left
-  sequence:
-    - service: androidtv.adb_command
-      data:
-        entity_id: media_player.shield_tv
-        command: "LEFT"
-  mode: queued
-  icon: mdi:chevron-left-circle-outline
-nav_right:
-  alias: Navigate Right
-  sequence:
-    - service: androidtv.adb_command
-      data:
-        entity_id: media_player.shield_tv
-        command: "RIGHT"
-  mode: queued
-  icon: mdi:chevron-right-circle-outline
-toggle_power:
-  alias: Toggle Shield Power
-  sequence:
-    - service: androidtv.adb_command
-      data:
-        entity_id: media_player.shield_tv
-        command: "POWER"
-  mode: queued
-  icon: mdi:power
-nav_up:
-  alias: Navigate Up
-  sequence:
-    - service: androidtv.adb_command
-      data:
-        entity_id: media_player.shield_tv
-        command: "UP"
-  mode: queued
-  icon: mdi:chevron-up-circle-outline
-remote_finder:
-  alias: Remote Finder
-  icon: mdi:target
-  mode: single
-  sequence:
-  - data:
-      command: 
-        am start -a android.intent.action.VIEW -d -n com.nvidia.remotelocator/.ShieldRemoteLocatorActivity
-      entity_id: media_player.shield_tv
-    service: androidtv.adb_command
