@@ -49,6 +49,8 @@ Shared via controlled by NVIDIA SHIELD TV Pro.
 
 === Navigate Back ===
 
+==== Script ====
+
  nav_back:
   alias: Navigate Back
   sequence:
@@ -104,6 +106,8 @@ Shared via controlled by NVIDIA SHIELD TV Pro.
 
 === Navigate Down ===
 
+==== Script ====
+
  nav_down:
    alias: Navigate Down
    sequence:
@@ -116,6 +120,8 @@ Shared via controlled by NVIDIA SHIELD TV Pro.
 
 === Navigate Left ===
 
+==== Script ====
+
  nav_left:
    alias: Navigate Left
    sequence:
@@ -127,6 +133,8 @@ Shared via controlled by NVIDIA SHIELD TV Pro.
    icon: mdi:chevron-left-circle-outline
 
 === Navigate Right ===
+
+==== Script ====
 
  nav_right:
    alias: Navigate Right
@@ -141,6 +149,8 @@ Shared via controlled by NVIDIA SHIELD TV Pro.
 == SHIELDS Controls ==
 === Launch Hulu ===
 
+==== Script ====
+
  launch_hulu:
    alias: Launch Hulu
    sequence:
@@ -153,6 +163,8 @@ Shared via controlled by NVIDIA SHIELD TV Pro.
 
 === Launch Netflix ===
 
+==== Script ====
+
  launch_netflix:
   alias: Launch Netflix
   sequence:
@@ -164,6 +176,8 @@ Shared via controlled by NVIDIA SHIELD TV Pro.
   icon: mdi:netflix
 
 === Remote Finder ===
+
+==== Script ====
 
  remote_finder:
    alias: Remote Finder
