@@ -35,6 +35,23 @@ Shared via controlled by NVIDIA SHIELD TV Pro.
 
 === Navigate Home ===
 
+==== Lovelace Snippet ====
+
+ - type: image
+   image: /local/icons/media_icons/home.svg
+   entity: script.nav_home
+   tap_action:
+     action: toggle
+   style:
+     top: 16em
+     left: 88%
+     width: 35px
+     height: 35px
+     background-color: 'rgb(255, 255, 255, 0.0)'
+     filter: invert(0.20)
+     border-radius: 4px
+     z-index: 2
+
 ==== Script ====
 
  nav_home:
@@ -48,6 +65,23 @@ Shared via controlled by NVIDIA SHIELD TV Pro.
    icon: mdi:home-circle-outline
 
 === Navigate Back ===
+
+==== Lovelace Snippet ====
+
+ - type: image
+   image: /local/icons/media_icons/back.svg
+   entity: script.nav_back
+   tap_action:
+     action: toggle
+   style:
+     top: 16em
+     left: 72%
+     width: 35px
+     height: 35px
+     background-color: 'rgb(255, 255, 255, 0.0)'
+     filter: invert(0.20)
+     border-radius: 4px
+     z-index: 2
 
 ==== Script ====
 
