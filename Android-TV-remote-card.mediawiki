@@ -1,6 +1,6 @@
 = Remote Logic =
 == Shared Controls ==
-Shared via controlled by NVIDIA SHIELD TV Pro.
+Shared and controlled by NVIDIA SHIELD TV Pro.
 === Toggle Power ===
 
 ==== Lovelace Snippet ====
