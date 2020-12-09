@@ -3,6 +3,26 @@
 Shared via controlled by NVIDIA SHIELD TV Pro.
 === Toggle Power ===
 
+==== Lovelace Snippet ====
+
+ - type: image
+  image: /local/icons/media_icons/power.svg
+  entity: script.toggle_power
+  tap_action:
+    action: toggle
+  show_state: null
+  style:
+    top: 10em
+    left: 10%
+    width: 54px
+    height: 54px
+    background-color: 'rgb(255, 255, 255, 0.0)'
+    filter: invert(0.20)
+    border-radius: 4px
+    z-index: 2	
+
+==== Script ====
+
  toggle_power:
    alias: Toggle Shield Power
    sequence:
@@ -14,6 +34,8 @@ Shared via controlled by NVIDIA SHIELD TV Pro.
    icon: mdi:power
 
 === Navigate Home ===
+
+==== Script ====
 
  nav_home:
    alias: Navigate Home
@@ -50,6 +72,25 @@ Shared via controlled by NVIDIA SHIELD TV Pro.
    icon: mdi:cursor-default-click-outline
 
 === Navigate Up ===
+
+==== Lovelace Snippet ====
+
+ - type: image 
+   image: /local/icons/media_icons/chevron-up.svg
+   entity: script.nav_up
+   tap_action:
+     action: toggle
+   style:
+     top: 4em
+     left: 80%
+     width: 54px
+     height: 54px
+     background-color: 'rgb(255, 255, 255, 0.0)'
+     filter: invert(0.20)
+     border-radius: 4px
+     z-index: 2
+
+==== Script ====
 
  nav_up:
    alias: Navigate Up
