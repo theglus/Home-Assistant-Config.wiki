@@ -1,3 +1,5 @@
-[Access via SSH] 
-[Maintaining HA using GitHub]
-[Version Control and Deployment]
+[[Access HA via SSH]]
+
+[[Maintaining HA using GitHub]]
+
+[[Version Control and Deployment]]
