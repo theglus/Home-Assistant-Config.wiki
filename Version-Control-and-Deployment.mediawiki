@@ -13,4 +13,4 @@ Checkout dev from origin
 === Automate using pushpull ===
  git config alias.pushpull '!git push && ssh <rootha> "cd /config && git checkout dev && git pull"'
 == Automate master ==
- git config alias.ha 'git checkout master && git rebase dev && git push'
+ git config alias.ha '!git checkout master && git rebase dev && git push && git checkout dev'
