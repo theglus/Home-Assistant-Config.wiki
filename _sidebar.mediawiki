@@ -1,4 +1,4 @@
-[[Development + Deployment Process]]
+[[Development Process]]
 * [[Access HA via SSH]]
 * [[Maintaining HA using GitHub]]
 * [[Version Control and Deployment]]
