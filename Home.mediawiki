@@ -1,14 +1,10 @@
 Welcome to my wiki, I hope it helps you with your Home Assistant setup 
 
-== [[Project DEPLOYMENT]] ==
+== [[Development + Deployment Process]] ==
 * [[Access HA via SSH]]
 * [[Maintaining HA using GitHub]]
 * [[Version Control and Deployment]]
-== [[Project DENNIS]] ==
-Create a streamlined home theater experience through the setup, integration, and automation of the following devices: Sony XBR55X900H (Sonny), Denon AVR-S960H (Dennis), NVIDIA Shield TV Pro (SHIELD).
-* [[NVIDIA Shield TV Pro]]
-* [[Denon AVR]]
-== [[Project WINSTON: Roborock S4]] ==
+== [[WINSTON my Roborock S4]] ==
 Centralize and simplify the management and maintenance of Winston the robovac in order to automate the cleaning of the:
 * Hallway
 * Living room
@@ -16,22 +12,3 @@ Centralize and simplify the management and maintenance of Winston the robovac in
 * Office
 * Guest bathroom
 This will be accomplished through the setup, integration, and automation of a Roborock S4 and it's accompanying mapping of the downstairs.
-== [[Project KIRBY]] == 
-Integrate Dyson TP04 air purifying fan and it's associated humidity, temp, and AQI sensors.
-== [[Project C.H.A.D]] ==
-Central Home Assistant Dashboard.
-* [[Android TV remote card]]
-* AVR remote card
-* Winston card
-* Winston map
-* System dashboard
-* Color selector
-* Brightness slider
-== [[Project FARNSWORTH]] ==
-Home Assistance notification system utilizing a Telegram bot named after Professor Farnsworth.
-== [[Project BIG DIG]] ==
-Home Assistant infrastructure work.
-* [[HACS]]
-* [[Automated Backups]
-* [[deCONZ]]
-* [[Recorder]]
